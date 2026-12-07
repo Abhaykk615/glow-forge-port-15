@@ -47,16 +47,22 @@ export function Navbar() {
             {NAV.map((item) => (
               <a
                 key={item.id}
-                href={`#${item.id}`}
+                href={`/#${item.id}`}
                 className="relative text-sm text-foreground/80 transition-colors hover:text-brand-coral"
               >
                 {item.label}
               </a>
             ))}
+            <Link
+              to="/resume"
+              className="relative text-sm text-foreground/80 transition-colors hover:text-brand-coral"
+            >
+              Resume
+            </Link>
           </nav>
 
           <a
-            href="#contact"
+            href="/#contact"
             className="hidden rounded-md border border-brand-coral/70 px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-brand-coral/10 md:inline-flex"
           >
             Let's talk
@@ -81,15 +87,22 @@ export function Navbar() {
               {NAV.map((item) => (
                 <a
                   key={item.id}
-                  href={`#${item.id}`}
+                  href={`/#${item.id}`}
                   onClick={() => setOpen(false)}
                   className="rounded-lg px-3 py-2 text-sm text-muted-foreground hover:bg-white/5 hover:text-foreground"
                 >
                   {item.label}
                 </a>
               ))}
+              <Link
+                to="/resume"
+                onClick={() => setOpen(false)}
+                className="rounded-lg px-3 py-2 text-sm text-muted-foreground hover:bg-white/5 hover:text-foreground"
+              >
+                Resume
+              </Link>
               <a
-                href="#contact"
+                href="/#contact"
                 onClick={() => setOpen(false)}
                 className="mt-2 rounded-lg bg-gradient-to-r from-brand-blue to-brand-purple px-3 py-2 text-center text-sm font-medium text-white"
               >

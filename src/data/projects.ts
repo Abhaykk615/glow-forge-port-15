@@ -14,6 +14,26 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
+    slug: "interview-ai",
+    title: "Interview AI",
+    category: "Full Stack",
+    tech: ["React", "Node.js", "Express.js", "MongoDB", "Gemini AI", "Puppeteer"],
+    description:
+      "AI-powered interview preparation platform that analyzes resumes against job descriptions to generate match scores, skill gaps, tailored technical and behavioral questions, and preparation roadmaps.",
+    features: [
+      "Gemini AI Match & Skill Gaps",
+      "Technical & Behavioral Questions",
+      "Preparation Roadmaps",
+      "JWT & HTTP-Only Cookie Auth",
+      "PDF Parsing (Multer & pdf-parse)",
+      "ATS Resume PDF (Puppeteer)",
+    ],
+    liveUrl: "https://interview-ai-five-smoky.vercel.app/",
+    githubUrl: "https://github.com/Abhaykk615/Interview-Ai",
+    accent: "from-brand-blue to-brand-purple",
+    featured: true,
+  },
+  {
     slug: "ai-resume-builder",
     title: "AI Resume Builder",
     category: "Full Stack",

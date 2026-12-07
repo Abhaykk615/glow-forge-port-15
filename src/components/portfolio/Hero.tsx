@@ -1,5 +1,6 @@
 import { motion } from "motion/react";
 import { ArrowRight, FileText } from "lucide-react";
+import { Link } from "@tanstack/react-router";
 // Image is in the public folder
 
 const TECHS = ["HTML5", "CSS", "JavaScript", "TypeScript", "React", "Next.js", "Node.js", "Git", "GitHub"];
@@ -67,6 +68,13 @@ export function Hero() {
               Got a project?
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
             </a>
+            <Link
+              to="/resume"
+              className="inline-flex items-center gap-2 rounded-md border border-brand-coral/70 px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:bg-brand-coral/10"
+            >
+              <FileText size={16} />
+              My Resume
+            </Link>
 
           </motion.div>
         </div>
@@ -99,13 +107,13 @@ export function Hero() {
           <div className="absolute right-0 top-1/2 -translate-y-1/2 font-display text-4xl text-brand-coral/60">&gt;</div>
 
           {/* Portrait */}
-          <div className="absolute inset-10 overflow-hidden rounded-full transition-transform duration-500 group-hover:scale-105">
+          <div className="absolute inset-10 overflow-hidden rounded-full bg-white transition-transform duration-500 group-hover:scale-105">
             <img
-              src="/pasportsize photo.jpeg"
+              src="/Professional Portrait in Pink Shirt-2.png"
               alt="Abhay Kumar portrait"
               width={900}
               height={1100}
-              className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+              className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
             />
           </div>
         </motion.div>
